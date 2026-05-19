@@ -1,0 +1,26 @@
+
+#include "res.h"
+
+VERSION id 1 "0.7"
+
+form id DA_FORM_ID at (2 130 156 28)
+modal
+savebehind
+helpid CV_HELP_ID
+begin
+	title "clipboard viewer"
+	field id CB_FILED_ID at (8 15 140 12) font 0 noneditable multiplelines maxchars 1024
+end
+
+string id CV_HELP_ID ""\
+	"clipboard viewer DA\n"\
+	"\tver.0.7\n"\
+	"\n"\
+	"Text Only (Max 1024 bytes)\n"\
+	"\n"\
+	"(c)1998-1999 by Hiroshi.Ono\n"\
+	"<pono@post.email.ne.jp>\n"\
+	"\n"\
+	"http://www.vector.co.jp/\n"\
+	"authors/VA001529/"
+
